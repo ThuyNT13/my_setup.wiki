@@ -5,3 +5,4 @@ packages to install:
 * `highlight-selected` - allows you to change all those *class* to *className* simply and efficiently
 * `language-babel` - staring at a screen of mono-color makes it difficult to differentiate good code from bad code and less aesthetically pleasing. 
 * `atom-typescript` - because Babel doesn't include Angular
+* `erb-snippets` - this inserts those squiggly-squids/ice cream cones/hamburgers that proliferate erb `<%= %>`
