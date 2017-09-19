@@ -9,3 +9,9 @@ Optional parameter of setting timeout if you want to enter your credentials afte
 ```bash
 $ git config --global credential.helper 'cache --timeout=1800' # 1800 seconds = 5 hours (360 seconds = 1 hour)
 ```
+
+for **Windows**: 
+
+```bash
+$ git config --global credential.helper wincred
+```
