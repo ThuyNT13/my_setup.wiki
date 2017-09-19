@@ -15,3 +15,10 @@ for **Windows**:
 ```bash
 $ git config --global credential.helper wincred
 ```
+
+---
+
+References
+---
+
+- [Caching your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git)
