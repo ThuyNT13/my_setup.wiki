@@ -22,7 +22,7 @@ pg -V
 Setup PostgreSQL user role
 ---
 
- For whatever reasons, it wasn't auto-created when I set up *postgreSQL* so I had to do it manually. To start off, sudo to *su* (Superuser/root) and as superuser access *postgres*:
+To start off, sudo to *su* (Superuser/root) and as superuser access *postgres*:
 
 ```bash
 user@ $ sudo su
