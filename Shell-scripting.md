@@ -1,3 +1,5 @@
+Hmmm...this is just meant to be a good resource for learning Shell scripting because I can't think of anywhere else to stick it for now...
+
 Tutorials
 ---
 [LinuxCommand.org](http://linuxcommand.org/index.php) a great beginner tutorial breaking down **The Shell**, but still fairly extensive in what it's teaching.  
