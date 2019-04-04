@@ -15,3 +15,4 @@ Looking for that thing...
 Setting permissions
 ---
 - [Permissions](http://linuxcommand.org/lc3_lts0090.php)
+- [chmod](https://ss64.com/bash/chmod.html) man pages
