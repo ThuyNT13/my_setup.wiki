@@ -1,8 +1,8 @@
 General Overview
 ---
-[LinuxCommand.org](http://linuxcommand.org/index.php) a great beginner tutorial breaking down **The Shell**, but still fairly extensive in what it's teaching.  
-[Floss Manuals - Command Line](http://write.flossmanuals.net/command-line/introduction/)
-[Bash Scripting: Everything you need to know about Bash-shell programming](https://itnext.io/bash-scripting-everything-you-need-to-know-about-bash-shell-programming-cd08595f2fba) - very good coverage of Bash topics to know
+* [LinuxCommand.org](http://linuxcommand.org/index.php) a great beginner tutorial breaking down **The Shell**, but still fairly extensive in what it's teaching.  
+* [Floss Manuals - Command Line](http://write.flossmanuals.net/command-line/introduction/)
+* [Bash Scripting: Everything you need to know about Bash-shell programming](https://itnext.io/bash-scripting-everything-you-need-to-know-about-bash-shell-programming-cd08595f2fba) - very good coverage of Bash topics to know
 
 Looking for that thing...
 ---
