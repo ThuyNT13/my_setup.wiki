@@ -16,3 +16,7 @@ Setting permissions
 ---
 - [Permissions](http://linuxcommand.org/lc3_lts0090.php)
 - [chmod](https://ss64.com/bash/chmod.html) man pages
+
+Extra
+---
+- [Creating a bash completion script](https://iridakos.com/programming/2018/03/01/bash-programmable-completion-tutorial)
