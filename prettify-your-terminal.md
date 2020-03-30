@@ -11,3 +11,4 @@ fi
 
 ## References:
 [.bash_profile vs .bashrc](https://medium.com/@abhinavkorpal/bash-profile-vs-bashrc-c52534a787d3) - excellent breakdown of difference between `.bash_profile`, `bashrc`, as well as `.profile`.
+[About bash_profile and bashrc on macOS](https://scriptingosx.com/2017/04/about-bash_profile-and-bashrc-on-macos/)
