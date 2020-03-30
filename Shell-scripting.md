@@ -10,6 +10,7 @@ Looking for that thing...
 - [How to Search for Files from the Linux Command Line](https://www.linux.com/learn/intro-to-linux/2017/3/how-search-files-linux-command-line)
 - [Finding things](https://swcarpentry.github.io/shell-novice/07-find/index.html) - **find** and **grep** overview
 - [How to Use Grep Command to Search Files in Linux](https://linuxize.com/post/how-to-use-grep-command-to-search-files-in-linux/)
+- [Mommy, I found it! — 15 Practical Linux Find Command Examples](https://www.thegeekstuff.com/2009/03/15-practical-linux-find-command-examples/)
 
 Setting permissions
 ---
