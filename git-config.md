@@ -22,3 +22,4 @@ References
 ---
 
 - [Caching your GitHub password in Git](https://help.github.com/articles/caching-your-github-password-in-git)
+- [_git config_ | Atlassian Git tutorial](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-config)
